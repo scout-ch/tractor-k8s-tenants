@@ -60,7 +60,7 @@ spec:
       sourceRef:
         kind: HelmRepository
         name: traefik
-      version: 43.2.0
+      version: 43.3.0
   interval: 1h
   driftDetection:
     mode: enabled
