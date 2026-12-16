@@ -67,7 +67,6 @@ module "infrastructure_production" {
         enabled          = true
         ingress_hostname = "grafana.k8s.tractor.scout.ch"
       }
-      ingress_hostname = "prometheus.k8s.tractor.scout.ch"
     }
   }
 }
