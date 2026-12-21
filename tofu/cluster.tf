@@ -8,7 +8,7 @@ module "kaas_production" {
 
   cluster = {
     name      = local.cluster_name
-    version   = "1.35"
+    version   = "1.37"
     pack_name = "dedicated_4"
     region    = "dc3-a"
   }
